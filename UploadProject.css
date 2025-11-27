@@ -1,0 +1,268 @@
+/* ------------------ GLOBAL ------------------ */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: #f8fafb;
+  color: #222;
+}
+
+/* Fade-in animation */
+.fade {
+  animation: fadeIn 0.5s ease;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Slide animation */
+.slide {
+  animation: slideIn 0.6s ease;
+}
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(30px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* ------------------ HERO ------------------ */
+.hero {
+  background: linear-gradient(135deg, #2614b4, #191fd4);
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 3px 9px rgba(0,0,0,0.12);
+}
+.hero h1 {
+  font-size: 48px;
+  font-weight: 600;
+}
+.hero p {
+  margin-top: 6px;
+  font-size: 18px;
+  opacity: 0.95;
+  font-weight: 500;
+}
+
+/* ------------------ STEP INDICATOR ------------------ */
+.progress-wrapper {
+  max-width: 700px;
+  margin: 35px auto;
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+}
+
+.step-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #e5e7eb;
+  color: #666;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.step-active {
+  background: #0c2596;
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0,168,107,0.35);
+}
+
+/* ------------------ PAGE LAYOUT ------------------ */
+.page-wrapper {
+  max-width: 1250px;
+  margin: 0 auto;
+  padding: 20px 30px;
+  display: flex;
+  gap: 40px;
+}
+
+/* ------------------ LEFT FORM CARD ------------------ */
+.form-card {
+  flex: 2;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+  border: 1px solid #e3e5e8;
+}
+
+/* ------------------ RIGHT SIDEBAR ------------------ */
+.sidebar {
+  flex: 1;
+  background: rgba(255,255,255,0.8);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.06);
+  height: fit-content;
+}
+
+.sidebar-title {
+  font-size: 20px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.tip {
+  background: #eafff2;
+  border-left: 4px solid #060c86;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  color: #333;
+  line-height: 1.4;
+}
+
+/* ------------------ FLOATING LABEL INPUTS ------------------ */
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.form-input {
+  width: 90%;
+  padding: 13px;
+  font-size: 16px;
+  border: 1px solid #cfd3d8;
+  border-radius: 12px;
+  background: #fff;
+  outline: none;
+  transition: 0.3s;
+}
+
+.form-input:focus {
+  border-color: #0f17ae;
+  box-shadow: 0 0 0 3px rgba(0,168,107,0.20);
+}
+
+.label {
+  position: absolute;
+  top: 14px;
+  left: 18px;
+  font-size: 15px;
+  color: #777;
+  background: white;
+  padding: 0 5px;
+  transition: 0.25s;
+}
+
+/* Floating label behavior */
+.form-input:focus + .label,
+.form-input:not(:placeholder-shown) + .label {
+  top: -9px;
+  font-size: 13px;
+  color: #0f1d95;
+}
+
+/* ------------------ STORY TEXTAREA ------------------ */
+textarea.form-input {
+  min-height: 150px;
+  resize: vertical;
+}
+
+/* ------------------ BANNER PREVIEW ------------------ */
+.banner-preview {
+  width: 100%;
+  height: 220px;
+  border-radius: 16px;
+  object-fit: cover;
+  margin-top: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* ------------------ BUTTON ------------------ */
+.btn {
+  width: 100%;
+  padding: 17px;
+  background: #0b22a9;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+.btn:hover {
+  background: #2d45dd;
+  transform: translateY(-2px);
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+@media (max-width: 900px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+}
+/* ------------------ PROGRESS BAR ------------------ */
+.progress-bar-wrapper {
+  max-width: 700px;
+  height: 8px;
+  background: #e5e7eb;
+  border-radius: 10px;
+  margin: -20px auto 25px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  background: #0f25a3;
+  transition: 0.35s ease;
+}
+
+/* ------------------ LIVE PREVIEW ------------------ */
+.preview-card {
+  margin-top: 10px;
+  padding: 15px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #e3e5e8;
+  box-shadow: 0px 4px 14px rgba(0,0,0,0.06);
+}
+
+.preview-image {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 12px;
+}
+
+.preview-placeholder {
+  width: 100%;
+  height: 160px;
+  background: #f0f0f0;
+  border-radius: 10px;
+  color: #777;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preview-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 8px 0 4px;
+}
+
+.preview-summary {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 8px;
+}
+
+.preview-goal {
+  font-size: 15px;
+  color: #333;
+  margin-top: 5px;
+}

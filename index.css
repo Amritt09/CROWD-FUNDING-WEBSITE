@@ -1,0 +1,13 @@
+/* ensure whole viewport is covered and remove default margins */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  background: #ffffff; /* or any page background you want */
+}
+
+/* ensure your root wrapper spans full width */
+.discover-root {
+  min-height: 100vh;
+  width: 100%;
+  background: var(--bg); /* var(--bg) is already #ffffff in your CSS */
+}

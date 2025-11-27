@@ -1,0 +1,124 @@
+.donation-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 120px auto 50px auto;
+  gap: 30px;
+  padding: 0 20px; /* side spacing */
+}
+
+/* Left image */
+.donation-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.donation-cover {
+  width: 100%;
+  max-width: 420px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0px 5px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* Right content */
+.donation-right {
+  flex: 1;
+  max-width: 450px;
+}
+
+.donation-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #222;
+}
+
+.donation-summary {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+/* Progress */
+.progress-box {
+  margin-bottom: 18px;
+}
+
+.progress-bar {
+  width: 100%;
+  background: #d7d7d7;
+  border-radius: 10px;
+  height: 10px;
+}
+
+.progress-fill {
+  background: linear-gradient(to right, #008f5a, #00a86b);
+  height: 100%;
+  border-radius: 10px;
+}
+
+.progress-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-top: 6px;
+}
+
+/* Form */
+.donation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.donation-form input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.donate-btn {
+  padding: 12px;
+  background: #00a86b;
+  border-radius: 8px;
+  border: none;
+  font-size: 1.05rem;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.donate-btn:hover {
+  background: #008f5a;
+  transform: translateY(-2px);
+}
+
+.donation-msg {
+  margin-top: 10px;
+  color: #006c3f;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+/* Mobile Formatting */
+@media (max-width: 900px) {
+  .donation-wrapper {
+    flex-direction: column;
+    max-width: 600px;
+    align-items: center;
+  }
+
+  .donation-cover {
+    height: 250px;
+  }
+
+  .donation-right {
+    width: 100%;
+  }
+}
